@@ -130,11 +130,11 @@ export default async function HomePage() {
         <section className="readme">
           <h2>Template Guide</h2>
           <p className="intro">
-            This Payload 3 + Next.js template uses PostgreSQL inside Docker for local development
-            (managed automatically by <code>scripts/start-postgresql.mjs</code>) and exposes both
-            REST (<code>/api/*</code>) and GraphQL (<code>/api/graphql</code>) APIs. In production (
-            <code>NODE_ENV=production</code>), this guide page is hidden and automatically redirects
-            visitors to <code>FRONTEND_URL</code> (or returns 404 if unset).
+            This Payload 4 (beta) + Next.js template uses PostgreSQL inside Docker for local
+            development (managed automatically by <code>scripts/start-postgresql.mjs</code>) and
+            exposes both REST (<code>/api/*</code>) and GraphQL (<code>/api/graphql</code>) APIs. In
+            production (<code>NODE_ENV=production</code>), this guide page is hidden and
+            automatically redirects visitors to <code>FRONTEND_URL</code> (or returns 404 if unset).
           </p>
 
           <h3>1. Quick Start</h3>
@@ -216,7 +216,7 @@ FRONTEND_URL=https://your-frontend-domain.com`}</code>
           <h4>Option B: Node.js PaaS (Railway, Render, etc.)</h4>
           <ol>
             <li>
-              Set Node version to <code>22.23+</code> (or <code>24+</code>) and enable{' '}
+              Set Node version to <code>24.22.3+</code> (or <code>26.13.1+</code>) and enable{' '}
               <code>pnpm</code> via Corepack.
             </li>
             <li>

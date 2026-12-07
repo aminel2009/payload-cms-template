@@ -1,10 +1,10 @@
-# Payload 3 + Next.js + PostgreSQL Template
+# Payload 4 + Next.js + PostgreSQL Template
 
-Production-ready Payload CMS 3 template configured with PostgreSQL, automatic local Docker database management, GraphQL + REST APIs, and Coolify / Node.js PaaS deployment.
+Production-ready Payload CMS 4 (beta) template configured with PostgreSQL, automatic local Docker database management, GraphQL + REST APIs, and Coolify / Node.js PaaS deployment.
 
 ## 1. Quick Start (Local Development)
 
-Requires **Node.js ≥ 22.23** (or ≥ 24.22), **pnpm**, and **Docker**.
+Requires **Node.js ≥ 24.22.3** (or ≥ 26.13.1), **pnpm**, and **Docker**.
 
 ```bash
 cp .env.example .env   # Configure DATABASE_URL, PAYLOAD_SECRET, FRONTEND_URL
